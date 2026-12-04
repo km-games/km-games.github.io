@@ -1,8 +1,8 @@
 {
-  "version": "1.8",
-  "versionCode": 6,
-  "size": 5895873,
-  "sha256": "66352acf32623ab4532f66f304ea60948bd75d27491ffcb23397f2a0a3cff4db",
+  "version": "1.8.1",
+  "versionCode": 7,
+  "size": 5896058,
+  "sha256": "3cd8794c851a727b2a2491a2038f43ad4bfc362edd5777e5b5fad6e1bdeb9c33",
   "url": "https://km-games.github.io/KM-Games-official.apk",
-  "notes": "KM Games 1.8 - accounts (username + password, no email), online rooms with friends, real weekly leaderboard, in-app account deletion, 28 games, pack-opening reveal, animations/haptics/sound. Fictional AI card art only, no real crests, no chat."
+  "notes": "KM Games 1.8.1 - fixes: friends challenge screen offers four games, profile avatar button no longer wipes the name, every screen opens at the top on phones, crash guard instead of a dead screen. All games start and play offline. Fictional AI card art only, no real crests, no chat."
 }
