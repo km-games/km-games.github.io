@@ -1,8 +1,8 @@
 {
-  "version": "1.7",
-  "versionCode": 5,
-  "size": 5894852,
-  "sha256": "6621433587a007cd6a869786ee1d77f2cdf60b305bfb776fef287783b7aa35c3",
+  "version": "1.8",
+  "versionCode": 6,
+  "size": 5895873,
+  "sha256": "66352acf32623ab4532f66f304ea60948bd75d27491ffcb23397f2a0a3cff4db",
   "url": "https://km-games.github.io/KM-Games-official.apk",
-  "notes": "KM Games 1.7 - 28 games, mode screen, Build a Team, pack-opening reveal, animations/particles/haptics/synthesised sound, 175-card catalog with club + country. Offline, no accounts or online play yet. Fictional AI card art only."
+  "notes": "KM Games 1.8 - accounts (username + password, no email), online rooms with friends, real weekly leaderboard, in-app account deletion, 28 games, pack-opening reveal, animations/haptics/sound. Fictional AI card art only, no real crests, no chat."
 }
